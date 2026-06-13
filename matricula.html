@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Matrícula</title>
+
+    <link rel="stylesheet" href="../Bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg cabecalho">
+            <div class="container">
+
+                <a class="navbar-brand" href="index.html">
+                    <img src="assets/imagens/logo-matricula.jpeg" class="logo-cabecalho" alt="Logo Educa+">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                    <ul class="navbar-nav mx-auto align-items-lg-center">
+                        <li class="nav-item"><a class="nav-link link-menu active" href="index.html">INÍCIO</a></li>
+                        <li class="nav-item"><a class="nav-link link-menu" href="matricula.html">MATRÍCULA</a></li>
+                        <li class="nav-item"><a class="nav-link link-menu" href="index.html#suporte">SUPORTE</a></li>
+                    </ul>
+
+                    <button class="botao-matricula">
+                        QUERO ME MATRICULAR!
+                    </button>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="pagina-matricula">
+        <div class="container-fluid">
+            <div class="row">
+
+                <!-- banner -->
+                <div class="col-lg-3 p-0 coluna-imagem">
+                    <img src="assets/imagens/WhatsApp Image 2026-06-11 at 19.03.09.jpeg" class="imagem-lateral"
+                        alt="Imagem lateral">
+                </div>
+
+                <div class="col-lg-9">
+                    <div class="conteudo-formulario">
+
+                        <h1>Formulário de Matrícula</h1>
+
+                        <p class="descricao-formulario">
+                            As informações fornecidas serão utilizadas exclusivamente para o cadastro acadêmico e
+                            contato
+                            durante o processo de matrícula. Contato: suporte@escola.com
+                        </p>
+
+                        <div class="card-formulario">
+                            <h3>Dados Pessoais do Aluno</h3>
+
+                            <div class="row g-3">
+
+                                <div class="col-md-8">
+                                    <label>Nome:*</label>
+                                    <input type="text" class="campo" id="inome" onblur="validarNome()">
+                                    <small id="erroNome"></small>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <label>Data de Nascimento:</label>
+                                    <input type="date" class="campo" id="idataNascimento">
+                                </div>
+
+                                <div class="col-md-4">
+                                    <label>CPF:*</label>
+                                    <input type="text" class="campo" id="icpf" onblur="validarCpf()">
+                                    <small id="erroCpf"></small>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <label>Gênero:</label>
+                                    <input type="text" class="campo" id="igenero">
+                                </div>
+
+                                <div class="col-md-4">
+                                    <label>Naturalidade:</label>
+                                    <input type="text" class="campo" id="inaturalidade">
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="card-formulario">
+                            <h3>Dados de Contato e Endereço</h3>
+
+                            <div class="row g-3">
+
+                                <div class="col-md-8">
+                                    <label>E-mail:*</label>
+                                    <input type="email" class="campo" id="iemail" onblur="validarEmail()">
+                                    <small id="erroEmail"></small>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <label>Telefone:*</label>
+                                    <input type="text" class="campo" id="itelefone" onblur="validarTelefone()">
+                                    <small id="erroTelefone"></small>
+                                </div>
+
+                                <div class="col-md-4"><label>CEP</label><input class="campo" id="icep"></div>
+                                <div class="col-md-4"><label>Cidade</label><input class="campo" id="icidade"></div>
+                                <div class="col-md-4"><label>Bairro</label><input class="campo" id="ibairro"></div>
+
+                                <div class="col-md-6"><label>Rua</label><input class="campo" id="irua"></div>
+                                <div class="col-md-2"><label>Número</label><input class="campo" id="inumero"></div>
+                                <div class="col-md-4"><label>Complemento</label><input class="campo" id="icomplemento">
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="card-formulario">
+                            <h3>Dados do Responsável Legal</h3>
+
+                            <div class="row g-3">
+
+                                <div class="col-md-8">
+                                    <label>Nome do Responsável:*</label>
+                                    <input type="text" class="campo" id="inomeResponsavel"
+                                        onblur="validarNomeResponsavel()">
+                                    <small id="erroNomeResponsavel"></small>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <label>Parentesco</label>
+                                    <input class="campo" id="iparentesco">
+                                </div>
+
+                                <div class="col-md-4">
+                                    <label>Data de Nascimento</label>
+                                    <input type="date" class="campo" id="DTNResponsavel">
+                                </div>
+
+                                <div class="col-md-4">
+                                    <label>Telefone</label>
+                                    <input class="campo" id="itelefoneResponsavel">
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <p class="texto-aviso">Confira se todos os campos foram preenchidos*</p>
+                        <p id="imsg"></p>
+
+                        <div class="text-center">
+                            <button type="button" class="botao-enviar" onclick="validarMatricula()">
+                                Enviar
+                            </button>
+                        </div>
+
+                        <div class="dados-area mt-4">
+                            <button class="botao-visualizar" onclick="mostrarMatriculas()">
+                                Visualizar matrículas
+                            </button>
+
+                            <div id="listaMatriculas" class="lista-matriculas"></div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-3 col-12">
+                    <p>COLÉGIO EDUCA+ FORMANDO MENTES CRÍTICAS PARA UM FUTURO BRILHANTE.</p>
+                    <img src="assets/imagens/logo-matricula.jpeg" class="logo-cabecalho">
+                </div>
+
+                <div class="col-lg-3 col-12">
+                    <h4>NAVEGAÇÃO</h4>
+                    <ul>
+                        <li><a href="index.html">INÍCIO</a></li>
+                        <li><a href="index.html#educa">EDUCA+</a></li>
+                        <li><a href="index.html#depoimentos">DEPOIMENTOS</a></li>
+                        <li><a href="index.html#suporte">SUPORTE</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-12">
+                    <h4>SECRETARIA</h4>
+                    <ul>
+                        <li>SEG-SEX: 8H ÀS 18H</li>
+                        <li>SÁB: 8H ÀS 12H</li>
+                        <li>AV. PRINCIPAL, 1230</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-12">
+                    <h4>REDES SOCIAIS</h4>
+                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+
+            </div>
+
+            <hr>
+            <p class="copyright">© 2026 COLÉGIO EDUCA+. TODOS OS DIREITOS RESERVADOS.</p>
+        </div>
+    </footer>
+
+    <script src="../Bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="JavaScript/script.js"></script>
+
+</body>
+
+</html>

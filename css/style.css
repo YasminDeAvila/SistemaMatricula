@@ -1,0 +1,529 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.cabecalho {
+    background-color: #f4f4f4;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+}
+
+.logo-cabecalho {
+    width: 120px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.link-menu {
+    color: #ff8c00 !important;
+    font-weight: 600;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.link-menu:hover {
+    color: #e67600 !important;
+}
+
+.botao-matricula {
+    background-color: #ff8c00;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.botao-matricula:hover {
+    background-color: #e67600;
+    transform: translateY(-2px);
+}
+
+.banner {
+    height: 400px;
+    overflow: hidden;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+.sobre-matricula h2 {
+    color: #ff8c00;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.sobre-matricula p {
+    color: #555;
+    line-height: 1.8;
+}
+
+/* =============== */
+.cards {
+    background-color: #ffffff;
+}
+
+.card-diferencial {
+    background: #f4e9e4;
+    border-radius: 20px;
+    padding: 35px 25px;
+    box-shadow: 5px 5px 0 #f3d77a;
+
+}
+
+.icone-card {
+    font-size: 1.5rem;
+    color: #ff7f50;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.card-diferencial h5 {
+    color: #ff7f50;
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.card-diferencial p {
+    color: #666;
+    margin-bottom: 0;
+    line-height: 1.6;
+}
+
+/* ================ */
+.section-depoimentos {
+    margin-top: 40px;
+    background-color: #f7f7f7;
+
+}
+
+.section-depoimentos .row {
+    text-align: center;
+    padding: 30px;
+}
+
+.section-depoimentos h2 {
+    color: #ff8c00;
+    font-weight: 700;
+    margin-bottom: 50px;
+}
+
+.conteudo-depoimento {
+    max-width: 800px;
+}
+
+.conteudo-depoimento p {
+    color: #505050;
+    font-weight: lighter;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.conteudo-depoimento small {
+    color: #ff8c00;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.section-depoimentos hr {
+    width: 500px;
+    align-self: center;
+    border-top: 2px solid #4a90e2;
+    opacity: 1;
+    margin: 40px auto;
+}
+
+/* ===================== */
+.section-matricula {
+    background-color: #f6f6f6;
+}
+
+.imagem-matricula img {
+    width: 100%;
+    border-radius: 20px;
+    display: block;
+}
+
+.conteudo-matricula {
+    padding: 20px;
+    text-align: center;
+}
+
+.conteudo-matricula h2 {
+    color: #ff8c00;
+    font-weight: 700;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.conteudo-matricula h4 {
+    font-size: 18px;
+    color: #4a90e2;
+    margin-bottom: 20px;
+}
+
+.conteudo-matricula p {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.botao-matricula {
+    display: inline-block;
+    background-color: #ff8c00;
+    color: #fff;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.botao-matricula:hover {
+    background-color: #e67600;
+    color: #fff;
+}
+
+/* ====================suporte */
+.section-suporte {
+    background-color: #f6f6f6;
+    padding: 80px
+}
+
+.conteudo-suporte h2 {
+    color: #ff8c00;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+}
+
+.conteudo-suporte {
+    text-align: center;
+}
+
+.item-suporte {
+    margin-bottom: 25px;
+}
+
+.item-suporte h4 {
+    color: #ff8c00;
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.item-suporte p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+/* Formulário */
+.formulario-suporte {
+    border: 1px solid #ff8c00;
+    border-radius: 15px;
+    padding: 25px;
+}
+
+.rotulo {
+    color: #ff8c00;
+    font-size: 12px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.campo {
+    width: 100%;
+    border: 1px solid #ff8c00;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.campo-mensagem {
+    width: 100%;
+    height: 100px;
+    border: 1px solid #ff8c00;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.botao-enviar {
+    background-color: #ff8c00;
+    color: white;
+    border: none;
+    padding: 8px 30px;
+    border-radius: 8px;
+    display: block;
+    margin: auto;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.botao-enviar:hover {
+    background-color: #e67600;
+}
+
+@media (max-width: 768px) {
+
+    .section-suporte {
+        padding: 50px 0;
+    }
+
+    .conteudo-suporte {
+        margin-bottom: 30px;
+    }
+
+    .conteudo-suporte h2 {
+        font-size: 22px;
+        margin-bottom: 25px;
+    }
+
+    .item-suporte {
+        margin-bottom: 20px;
+    }
+
+    .item-suporte h4 {
+        font-size: 0.95rem;
+    }
+
+    .item-suporte p {
+        font-size: 16px;
+    }
+
+    .formulario-suporte {
+        padding: 20px;
+    }
+
+    .campo,
+    .campo-mensagem {
+        font-size: 16px;
+    }
+
+    .campo {
+        height: 45px;
+    }
+
+    .campo-mensagem {
+        height: 120px;
+    }
+
+    .botao-enviar {
+        width: 50%;
+        padding: 12px;
+    }
+}
+
+/* ==========footer */
+.footer {
+    background-color: #f4f4f4;
+    padding: 60px 0 20px;
+    text-align: center;
+    border-top: 1px solid #ff8c00;
+}
+
+.footer h4 {
+    color: #ff8c00;
+    font-weight: 700;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.footer p,
+.footer li,
+.footer a {
+    color: #ff8c00;
+    text-decoration: none;
+}
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer li {
+    margin-bottom: 10px;
+}
+
+.footer-redes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.footer-redes a {
+    font-size: 1.8rem;
+}
+
+.footer hr {
+    width: 350px;
+    margin: 40px auto 25px;
+    border-top: 2px solid #268be3;
+    opacity: 1;
+}
+
+.footer .col-lg-3 {
+    margin-bottom: 30px;
+}
+
+.copyright {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+@media (max-width: 991px) {
+
+    .footer {
+        text-align: center;
+    }
+
+}
+
+/* ==========Página Matrícula================== */
+.pagina-matricula {
+    background: #f5f5f5;
+}
+
+
+.conteudo-formulario {
+    padding: 40px;
+}
+
+.conteudo-formulario h1 {
+    color: #ff8c00;
+    font-weight: 700;
+}
+
+.descricao-formulario {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.card-formulario {
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, .15);
+}
+
+.card-formulario h3 {
+    color: #ff8c00;
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.campo {
+    width: 100%;
+    height: 40px;
+    border: 1px solid #cfcfcf;
+    border-radius: 8px;
+    padding: 0 12px;
+}
+
+.texto-aviso {
+    text-align: center;
+    color: #45c7ff;
+    font-weight: 600;
+}
+
+.botao-enviar {
+    background: #ff8c00;
+    color: #fff;
+    border: none;
+    padding: 10px 40px;
+      border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 600;
+}
+.botao-enviar:hover {
+    transform: translateY(-1px);
+}
+
+.imagem-lateral {
+    width: 100%;
+   height: auto;
+    object-fit: cover;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+
+    .imagem-lateral {
+        height: 300px;
+        width: 100%;
+        object-fit: cover;
+        object-position: top;
+    }
+
+}
+
+/* celular */
+@media (max-width: 768px) {
+
+    .imagem-lateral {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        object-position: top;
+    }
+
+    .conteudo-formulario {
+        padding: 20px;
+    }
+
+}
+
+small{
+    color: red;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.dados-area {
+    background-color: rgb(77, 187, 255);
+    padding: 40px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.botao-visualizar {
+    background:  #4a90e2;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 600;
+}
+.botao-visualizar:hover {
+    transform: translateY(-1px);
+}
+
+.lista-matriculas {
+    width: 100%;
+    max-width: 900px;
+    margin-top: 25px;
+}
+.card-matricula {
+    background: #fff;
+    border-radius: 12px;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    
+}
